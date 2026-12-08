@@ -10,13 +10,13 @@ class MascotaTest {
     @Test
     void cambiarPesoGuardaElPesoNuevo() {
         Mascota canela = new Mascota("Canela", "PERRO", 12.0);
-        canela.cambiarPeso(12.5);
+        canela.cambiarPesoKg(12.5);
         assertEquals(12.5, canela.getPesoKg(), 0.001);
     }
 
     @Test
     void unPesoDeCeroNoSeAcepta() {
         Mascota firulais = new Mascota("Firulais", "PERRO", 20.0);
-        assertThrows(IllegalArgumentException.class, () -> firulais.cambiarPeso(0));
+        assertThrows(IllegalArgumentException.class, () -> firulais.cambiarPesoKg(0));
     }
 }
