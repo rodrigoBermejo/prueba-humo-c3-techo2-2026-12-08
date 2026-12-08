@@ -23,7 +23,7 @@ public class Mascota {
         return peso;
     }
 
-    public void cambiarPeso(double pesoNuevo) {
+    public void cambiarPesoKg(double pesoNuevo) {
         if (pesoNuevo <= 0) {
             throw new IllegalArgumentException("El peso tiene que ser mayor que cero");
         }
