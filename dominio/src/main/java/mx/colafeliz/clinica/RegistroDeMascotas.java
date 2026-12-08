@@ -32,4 +32,8 @@ public class RegistroDeMascotas {
         }
         return pesoTotal;
     }
+
+    public void registrarPeso(String nombre, double pesoNuevo) {
+        buscarPorNombre(nombre).cambiarPeso(pesoNuevo);
+    }
 }

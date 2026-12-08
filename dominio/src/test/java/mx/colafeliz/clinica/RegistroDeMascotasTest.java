@@ -21,4 +21,12 @@ class RegistroDeMascotasTest {
         registro.registrar(new Mascota("Paco", "AVE", 0.3));
         assertEquals(32.0, registro.resumenPorEspecie().get("PERRO"), 0.001);
     }
+
+    @Test
+    void registrarPesoCambiaElPesoDeCanela() {
+        RegistroDeMascotas registro = new RegistroDeMascotas();
+        registro.registrar(new Mascota("Canela", "PERRO", 12.0));
+        registro.registrarPeso("Canela", 12.5);
+        assertEquals(12.5, registro.buscarPorNombre("Canela").getPesoKg(), 0.001);
+    }
 }
