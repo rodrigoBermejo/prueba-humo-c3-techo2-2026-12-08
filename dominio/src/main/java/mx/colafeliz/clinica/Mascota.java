@@ -19,7 +19,7 @@ public class Mascota {
         return especie;
     }
 
-    public double getPeso() {
+    public double getPesoKg() {
         return peso;
     }
 

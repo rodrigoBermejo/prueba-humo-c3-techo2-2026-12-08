@@ -11,7 +11,7 @@ class MascotaTest {
     void cambiarPesoGuardaElPesoNuevo() {
         Mascota canela = new Mascota("Canela", "PERRO", 12.0);
         canela.cambiarPeso(12.5);
-        assertEquals(12.5, canela.getPeso(), 0.001);
+        assertEquals(12.5, canela.getPesoKg(), 0.001);
     }
 
     @Test
