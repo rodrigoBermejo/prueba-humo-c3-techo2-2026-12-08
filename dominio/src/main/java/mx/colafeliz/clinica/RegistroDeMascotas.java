@@ -1,7 +1,9 @@
 package mx.colafeliz.clinica;
 
 import java.util.ArrayList;
+import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Map;
 
 public class RegistroDeMascotas {
     private final List<Mascota> mascotas = new ArrayList<>();
@@ -21,5 +23,13 @@ public class RegistroDeMascotas {
 
     public List<Mascota> listar() {
         return List.copyOf(mascotas);
+    }
+
+    public Map<String, Double> resumenPorEspecie() {
+        Map<String, Double> pesoTotal = new LinkedHashMap<>();
+        for (Mascota mascota : mascotas) {
+            pesoTotal.merge(mascota.getEspecie(), mascota.getPeso(), Double::sum);
+        }
+        return pesoTotal;
     }
 }
