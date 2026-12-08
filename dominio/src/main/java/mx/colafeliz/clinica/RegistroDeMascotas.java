@@ -28,7 +28,7 @@ public class RegistroDeMascotas {
     public Map<String, Double> resumenPorEspecie() {
         Map<String, Double> pesoTotal = new LinkedHashMap<>();
         for (Mascota mascota : mascotas) {
-            pesoTotal.merge(mascota.getEspecie(), mascota.getPeso(), Double::sum);
+            pesoTotal.merge(mascota.getEspecie(), mascota.getPesoKg(), Double::sum);
         }
         return pesoTotal;
     }
